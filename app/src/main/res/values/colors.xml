@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="void_slate">#FF0B101A</color>
+    <color name="panel_charcoal">#FF141C2B</color>
+    <color name="international_orange">#FFFF5A26</color>
+    <color name="apollo_bone">#FFF0EEE9</color>
+    <color name="telemetry_cyan">#FF38BDF8</color>
+    <color name="signal_amber">#FFF59E0B</color>
+    <color name="nominal_mint">#FF2DD4BF</color>
+    <color name="critical_coral">#FFFB7185</color>
+</resources>

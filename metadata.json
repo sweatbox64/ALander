@@ -1,0 +1,6 @@
+{
+  "name": "Apogee Lander",
+  "description": "A retro-NASA minimalist lunar lander space game with 50 mixed side-view and radial-gravity levels, ship upgrades, side objectives, and procedural Endless Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Apogee Lander</string>
+    <string name="cd_hero_banner">Retro-NASA lunar lander descending toward a glowing moon horizon</string>
+    <string name="cd_pause">Pause mission</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open flight manual and settings</string>
+    <string name="cd_rotate_left">Rotate counterclockwise</string>
+    <string name="cd_rotate_right">Rotate clockwise</string>
+    <string name="cd_thrust">Fire main engine</string>
+    <string name="cd_stabilize">Engage attitude stabilizer</string>
+    <string name="cd_credits">Mission credits balance</string>
+    <string name="cd_ship_blueprint">Interactive lander blueprint preview</string>
+    <string name="label_continue">CONTINUE MISSION</string>
+    <string name="label_atlas">MISSION ATLAS</string>
+    <string name="label_endless">ENDLESS DESCENT</string>
+    <string name="label_hangar">SHIP HANGAR</string>
+    <string name="label_settings">FLIGHT MANUAL</string>
+    <string name="label_launch">LAUNCH DESCENT</string>
+    <string name="label_retry">RETRY MISSION</string>
+    <string name="label_next_mission">NEXT MISSION</string>
+    <string name="label_next_drop">NEXT DROP</string>
+    <string name="label_resume">RESUME</string>
+    <string name="label_abort">ABORT TO ATLAS</string>
+    <string name="label_return_deck">FLIGHT DECK</string>
+    <string name="empty_endless_runs">No endless runs logged yet. Launch your first descent to record a streak.</string>
+    <string name="reset_confirm_title">Reset Mission Data?</string>
+    <string name="reset_confirm_body">This clears all 50 mission stars, hangar upgrades, credits, and endless records on this device.</string>
+</resources>
