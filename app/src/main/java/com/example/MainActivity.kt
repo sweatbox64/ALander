@@ -153,6 +153,7 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onNextEndlessDrop = { viewModel.launchNextEndlessDrop() },
                                     onOpenHangar = { viewModel.navigateTo(AppScreen.Hangar) },
+                                    onReturnToAtlas = { viewModel.returnToAtlas() },
                                     onBack = { viewModel.navigateBack() }
                                 )
                             } else {

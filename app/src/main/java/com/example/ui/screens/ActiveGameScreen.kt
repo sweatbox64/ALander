@@ -29,6 +29,7 @@ import androidx.compose.material.icons.automirrored.filled.RotateLeft
 import androidx.compose.material.icons.automirrored.filled.RotateRight
 import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.Radar
@@ -99,6 +100,7 @@ fun ActiveGameScreen(
     onNextMission: () -> Unit,
     onNextEndlessDrop: () -> Unit,
     onOpenHangar: () -> Unit,
+    onReturnToAtlas: () -> Unit,
     onBack: () -> Unit
 ) {
     BackHandler {
@@ -645,6 +647,31 @@ fun ActiveGameScreen(
                                 text = if (gameState.blueprint.isEndless) "NEW ENDLESS RUN" else stringResource(R.string.label_retry),
                                 style = MaterialTheme.typography.labelLarge
                             )
+                        }
+
+                        if (!gameState.blueprint.isEndless) {
+                            OutlinedButton(
+                                onClick = onReturnToAtlas,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(48.dp)
+                                    .testTag("crash_return_atlas_button"),
+                                shape = RoundedCornerShape(10.dp),
+                                border = BorderStroke(1.dp, TelemetryCyan.copy(alpha = 0.6f))
+                            ) {
+                                Icon(
+                                    Icons.Filled.Explore,
+                                    contentDescription = null,
+                                    tint = TelemetryCyan,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(Modifier.size(8.dp))
+                                Text(
+                                    text = stringResource(R.string.label_return_atlas),
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = TelemetryCyan
+                                )
+                            }
                         }
 
                         Row(

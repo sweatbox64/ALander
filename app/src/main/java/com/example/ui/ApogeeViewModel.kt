@@ -119,6 +119,16 @@ class ApogeeViewModel(application: Application) : AndroidViewModel(application) 
         _backstack.value = listOf(AppScreen.FlightDeck)
     }
 
+    fun returnToAtlas() {
+        audioHaptics.stopThruster()
+        audioHaptics.playClick()
+        val gs = _gameState.value
+        if (gs != null && gs.blueprint.isEndless) {
+            finalizeEndlessIfNeeded(gs)
+        }
+        _backstack.value = listOf(AppScreen.FlightDeck, AppScreen.MissionAtlas)
+    }
+
     fun setSettingsVisible(visible: Boolean) {
         audioHaptics.playClick()
         _showSettings.value = visible

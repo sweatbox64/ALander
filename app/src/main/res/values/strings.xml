@@ -21,6 +21,7 @@
     <string name="label_next_drop">NEXT DROP</string>
     <string name="label_resume">RESUME</string>
     <string name="label_abort">ABORT TO ATLAS</string>
+    <string name="label_return_atlas">RETURN TO ATLAS</string>
     <string name="label_return_deck">FLIGHT DECK</string>
     <string name="empty_endless_runs">No endless runs logged yet. Launch your first descent to record a streak.</string>
     <string name="reset_confirm_title">Reset Mission Data?</string>
